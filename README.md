@@ -31,3 +31,27 @@ trail, ...) is in `krystallos_base`.
 | shapes | rounding 10, rounding power 2.5, gaps 5 inside and 10 outside, padding 10 |
 | depth | shadow range 5 and power 4, glow range 5 and power 4, blur 20 px in 4 passes |
 | cursor | 24 px, the cursor app's own theme |
+
+# ☦
+
+```
+   Ὤ
+ Ὁ   Ν
+Ι̅Ϲ̅ │ Χ̅Ϲ̅
+───┼───
+ΝΙ │ ΚΑ
+   ☦
+```
+
+Εἰς δόξαν τοῦ Θεοῦ<br>
+*To the glory of God*
+
+Τῇ Ὑπεραγίᾳ Θεοτόκῳ δόξα<br>
+*Glory to the Most Holy Theotokos*
+
+Δόξα τῷ Θεῷ πάντων ἕνεκεν<br>
+*Glory to God for all things*
+
+ΑΜΗΝ
+
+☦
