@@ -1,7 +1,7 @@
 .{
-    .name = .kosm_krystallos,
+    .name = .krystallos,
     .version = "0.0.0",
-    .fingerprint = 0x7dade7891e760a96, // Changing this has security and trust implications.
+    .fingerprint = 0x55f2009490425e63, // Changing this has security and trust implications.
     .minimum_zig_version = "0.17.0",
     .dependencies = .{
         .kosm_look = .{

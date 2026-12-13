@@ -1,4 +1,4 @@
-# kosm_krystallos
+# krystallos
 
 Krystallos (κρύσταλλος, ice), a look for kosm: a deep blue-black with ice-white text, the blue
 as the accent and the cyan as the second highlight, translucent backgrounds at alpha 0.5,
@@ -11,13 +11,13 @@ dresses anything that reads a look: the base's apps, a Starlight site, a project
 | `light_look` | the light look: the ice as the background, the hues 0.12 darker in OKLCH lightness |
 
 ```lua
-local look = kosm_krystallos.look()
+local look = krystallos.look()
 local base = kosm_base.from(look, "all")
-local site = kosm_starlight.fromLook(kosm_krystallos.look())
+local site = kosm_starlight.fromLook(krystallos.look())
 ```
 
 What Krystallos changes in single apps of the base (Hyprland's blur colors, kitty's cursor
-trail, ...) is in `kosm_krystallos_base`.
+trail, ...) is in `krystallos_base`.
 
 ## The look
 

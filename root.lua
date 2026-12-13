@@ -1,7 +1,7 @@
 -- Krystallos (κρύσταλλος, ice): the sea of glass like crystal before the Throne (Rev 4:6).
 -- A look: its palette with the blue as the accent and the cyan as the second highlight,
 -- translucent backgrounds, its fonts and shared values, dark (`look`) and light
--- (`light_look`). What it changes in single apps of the base is kosm_krystallos_base's.
+-- (`light_look`). What it changes in single apps of the base is krystallos_base's.
 
 -- Everything Krystallos' look sets. The functions below only hand them on.
 local values = {
